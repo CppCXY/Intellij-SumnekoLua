@@ -12,7 +12,7 @@ group = "com.cppcxy"
 
 // 版本配置
 object Versions {
-    const val luals = "3.18.2"
+    const val luals = "3.19.2"
     const val jvm = "17"
     const val ideaSDK = "2026.2"
 }
@@ -28,7 +28,7 @@ private val buildDataList = listOf(
     BuildData(
         ideaSDKShortVersion = "262",
         sinceBuild = "261",
-        untilBuild = "262.*"
+        untilBuild = "263.*"
     )
 )
 
